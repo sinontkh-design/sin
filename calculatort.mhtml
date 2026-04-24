@@ -1,0 +1,122 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: http://127.0.0.1:5500/IndexCal.html
+Subject: calculatort
+Date: Wed, 15 Apr 2026 22:00:07 +0700
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--bTHCNehh7sgHcUdr42MhFQ0rTf8JLFaMzzsRz4HuHx----"
+
+
+------MultipartBoundary--bTHCNehh7sgHcUdr42MhFQ0rTf8JLFaMzzsRz4HuHx----
+Content-Type: text/html
+Content-ID: <frame-7E104E7C1454478BC27201D3D68A7D0F@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://127.0.0.1:5500/IndexCal.html
+
+<!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8"><link rel=3D"stylesheet" type=3D"text/=
+css" href=3D"cid:css-7e646f6c-8f3c-40b4-82f1-e244d9abb831@mhtml.blink" />
+   =20
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1.0">
+    <title>calculatort</title>
+    <link rel=3D"stylesheet" href=3D"http://127.0.0.1:5500/styleCal.css">
+<!-- Code injected by Five-server -->
+ =20
+  </head>
+<body>
+    <div id=3D"calculator">
+        <input id=3D"display" readonly=3D"">
+        <div id=3D"key">
+            <button class=3D"operator-btn">+</button>
+            <button>7</button>
+            <button>8</button>
+            <button>9</button>
+            <button class=3D"operator-btn">-</button>
+           =20
+            <button>4</button>
+            <button>5</button>
+            <button>6</button>
+            <button class=3D"operator-btn">*</button>
+          =20
+            <button>1</button>
+            <button>2</button>
+            <button>3</button>
+            <button class=3D"operator-btn">/</button>
+          =20
+            <button>0</button>
+            <button>.</button>
+            <button class=3D"operator-btn">=3D</button>
+            <button class=3D"operator-btn">C</button>
+        </div>
+    </div>
+   =20
+
+</body></html>
+------MultipartBoundary--bTHCNehh7sgHcUdr42MhFQ0rTf8JLFaMzzsRz4HuHx----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://127.0.0.1:5500/styleCal.css
+
+@charset "utf-8";
+
+body { margin: 0px; display: flex; justify-content: center; align-items: ce=
+nter; height: 100vh; background-color: rgb(26, 26, 26); }
+
+#calculator { font-family: Arial, Helvetica, sans-serif; background-color: =
+rgb(38, 38, 38); border-radius: 15px; max-width: 500px; overflow: hidden; }
+
+#display { width: 100%; padding: 20px; font-size: 5rem; text-align: left; b=
+order-width: medium; border-style: none; border-color: currentcolor; border=
+-image: initial; background-color: rgb(51, 51, 51); color: white; }
+
+#key { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; pad=
+ding: 25px; }
+
+button { width: 100px; height: 100px; border-radius: 50px; border-width: me=
+dium; border-style: none; border-color: currentcolor; border-image: initial=
+; background-color: rgb(77, 77, 77); color: white; font-size: 3rem; font-we=
+ight: bold; cursor: pointer; }
+
+button:hover { background-color: rgb(102, 102, 102); }
+
+button:active { background-color: rgb(128, 128, 128); }
+
+.operator-btn { background-color: rgb(255, 159, 26); }
+
+.operator-btn:hover { background-color: rgb(255, 181, 77); }
+
+.operator-btn:active { background-color: rgb(255, 202, 128); }
+------MultipartBoundary--bTHCNehh7sgHcUdr42MhFQ0rTf8JLFaMzzsRz4HuHx----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-7e646f6c-8f3c-40b4-82f1-e244d9abb831@mhtml.blink
+
+@charset "utf-8";
+
+@keyframes fadeOutHighlight {=20
+  0% { background-color: rgba(155, 215, 255, 0.5); }
+  100% { background-color: rgba(155, 215, 255, 0); }
+}
+
+@keyframes fadeOutHighlightIMG {=20
+  0% { filter: sepia(100%) hue-rotate(180deg) saturate(200%); }
+  33% { filter: sepia(66%) hue-rotate(180deg) saturate(100%); }
+  50% { filter: sepia(50%) hue-rotate(90deg) saturate(50%); }
+  66% { filter: sepia(33%) hue-rotate(0deg) saturate(100%); }
+  100% { filter: sepia(0%) hue-rotate(0deg) saturate(100%); }
+}
+
+@keyframes fiveserverInfoPopup {=20
+  0% { top: -40px; }
+  15% { top: 4px; }
+  85% { top: 4px; }
+  100% { top: -40px; }
+}
+
+@media (max-width: 640px) {
+  #fiveserver-info-wrapper { max-width: 98%; }
+  #fiveserver-info { border-radius: 0px; }
+}
+------MultipartBoundary--bTHCNehh7sgHcUdr42MhFQ0rTf8JLFaMzzsRz4HuHx------
